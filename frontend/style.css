@@ -1,0 +1,22 @@
+/* styles.css - small helper styles */
+.btn-primary {
+  @apply px-4 py-2 bg-indigo-600 text-white rounded;
+}
+.btn-success {
+  @apply px-4 py-2 bg-emerald-600 text-white rounded;
+}
+.btn-ghost {
+  @apply px-4 py-2 bg-sky-50 text-sky-700 rounded;
+}
+.btn-danger {
+  @apply px-4 py-2 bg-rose-600 text-white rounded;
+}
+
+/* fallback if @apply not supported in your environment, we keep basic CSS */
+.btn-primary, .btn-success, .btn-ghost, .btn-danger {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  font-weight:600;
+}
